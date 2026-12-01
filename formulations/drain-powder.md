@@ -91,6 +91,7 @@ Targets:
 Combine thoroughly and store in a sealed, labelled container.
 
 Recommended label: "Deep Drain Powder"
+Recommended label: "Laundry Booster"
 
 ---
 
