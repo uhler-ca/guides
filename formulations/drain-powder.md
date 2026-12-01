@@ -52,7 +52,9 @@ Think of this formulation as preventative maintenance.
 - 1 part Washing Soda
 - 1 part Baking Soda
 
-Combine in a sealed container and label it "Mid-Cycle Drain Powder"
+Combine thoroughly and store in a sealed, labelled container.
+
+Recommended label: "Mid-Cycle Drain Powder"
 
 ---
 
@@ -83,10 +85,12 @@ Targets:
 ## Formula
 
 - 1 part Washing Soda
-- 1 part Soda
+- 1 part Baking Soda
 - 1 part Borax
 
-Combine in a sealed container and label it "Deep Drain Powder"
+Combine thoroughly and store in a sealed, labelled container.
+
+Recommended label: "Deep Drain Powder"
 
 ---
 
