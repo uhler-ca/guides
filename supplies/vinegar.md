@@ -1,75 +1,116 @@
-# Borax
+# Vinegar
 
-Borax (sodium tetraborate) is a naturally occurring mineral salt commonly used for cleaning, deodorizing, laundry applications, and household maintenance.
+Household vinegar is a dilute solution of acetic acid in water.
 
-It has been used for generations as an inexpensive multipurpose cleaning supply and remains useful for a variety of maintenance tasks around the home.
+For many years vinegar was promoted as a universal household cleaner. While it remains useful in certain situations, many mineral-removal and descaling tasks are often performed more effectively with citric acid.
+
+Vinegar still has a place in a practical household maintenance toolkit, particularly where low cost, wide availability, and large-volume use are advantages.
 
 ---
 
 # Common Uses
 
-Borax is commonly used for:
+Vinegar is commonly used for:
 
-- Laundry boosting
-- Odour control
-- Household cleaning
-- Drain maintenance
-- General-purpose washing
-- Biological growth control in some cleaning applications
-
----
-
-# What Borax Does Well
-
-Borax is particularly useful for:
-
-- Cleaning heavily soiled surfaces
-- Deodorizing
-- Improving detergent performance
-- Helping remove soap residue
-- Supporting drain maintenance programs
-
-Borax works best as part of a cleaning system rather than as a standalone miracle product.
+- Floor cleaning
+- Laundry rinse applications
+- Odour reduction
+- Drain maintenance programs
+- Light hard-water cleaning
+- General household cleaning
 
 ---
 
-# What Borax Does Not Do Well
+# What Vinegar Does Well
 
-Borax is generally poor at removing:
+Vinegar is useful for:
 
-- Heavy mineral scale
-- Calcium deposits
-- Iron staining
-- Limescale
-- Hard-water crust
+- Mild mineral deposits
+- Light soap residue
+- Odour reduction
+- Large-scale cleaning where cost matters
+- Acid rinse applications
 
-For mineral deposits, citric acid is usually the preferred supply.
+Vinegar can help dissolve mineral deposits, although it is generally slower and less concentrated than purpose-made citric acid solutions.
 
 ---
 
-# Common Household Applications
+# What Vinegar Does Not Do Well
 
-## Laundry
+Vinegar is generally poor at removing:
 
-Borax is commonly added to laundry to:
+- Grease
+- Oils
+- Heavy organic buildup
+- Thick limescale
+- Severe iron staining
 
-- Boost detergent performance
+For mineral deposits, citric acid is often the preferred supply.
+
+For grease and soap accumulations, washing soda is often more effective.
+
+---
+
+# Current Role in This Guide Collection
+
+As this library evolved, citric acid replaced many of vinegar's traditional cleaning roles.
+
+Today, vinegar is primarily used for:
+
+- Floor cleaning
+- Laundry applications
+- Plumbing trap maintenance
+- General-purpose acidic rinses
+
+Many appliance descaling procedures that historically used vinegar now reference citric acid instead.
+
+---
+
+# Floor Cleaning
+
+Vinegar can be useful for cleaning certain:
+
+- Vinyl floors
+- Ceramic tile
+- Some laminate flooring
+
+It is often used as a low-cost acidic rinse that helps remove light mineral films and soap residue.
+
+Always follow the flooring manufacturer's recommendations.
+
+Avoid use on:
+
+- Marble
+- Limestone
+- Travertine
+- Natural stone
+- Terrazzo
+
+---
+
+# Laundry Applications
+
+Vinegar is sometimes used in the rinse cycle to:
+
 - Reduce odours
-- Improve cleaning effectiveness
-- Assist cleaning in hard-water conditions
+- Assist in removing detergent residue
+- Act as a fabric-softener substitute
+
+Because vinegar is relatively inexpensive, it remains a practical option when treating large volumes of water.
 
 ---
 
-## Drain Maintenance
+# Plumbing Trap Maintenance
 
-Borax is used in the monthly deep-clean stage of the Plumbing Trap Maintenance Program.
+Within the Plumbing Trap Maintenance Program, vinegar serves a specialized role.
 
-Combined with:
+Rather than acting primarily as a cleaner, it is used as part of a reaction-based treatment that can help physically loosen soft accumulations.
 
-- Washing Soda
-- Baking Soda
+In this context:
 
-it helps create a stronger cleaning soak for organic buildup.
+- Contact time remains important
+- Mechanical disruption is valuable
+- The vinegar itself is only part of the overall process
 
 See:
 
@@ -77,58 +118,31 @@ See:
 
 ---
 
-## General Cleaning
-
-Borax solutions can be useful for:
-
-- Utility rooms
-- Workshop cleanup
-- Garbage container cleaning
-- Outdoor cleaning projects
-
----
-
-# Understanding Borax
-
-Borax is mildly alkaline.
-
-This makes it particularly effective against:
-
-- Organic residues
-- Soap films
-- Certain odours
-
-When paired with acidic cleaners such as citric acid, borax is generally used as a separate treatment rather than mixed directly together.
-
----
-
 # Storage
 
-Store borax:
+Store vinegar:
 
-- In a cool, dry location
-- In a sealed container
-- Away from moisture
+- In its original container
+- With the cap tightly closed
+- Away from direct sunlight
 
-Borax has a long shelf life when kept dry.
-
-Clumping does not normally affect performance.
+Vinegar has an exceptionally long shelf life and requires little special handling.
 
 ---
 
 # Safety
 
+For normal household use, vinegar is one of the safer cleaning supplies available.
+
 Avoid:
 
-- Inhaling dust
 - Eye contact
-- Ingestion
+- Inhaling concentrated vapours
+- Mixing with bleach
 
-Wash hands after use.
+Never mix vinegar with chlorine bleach.
 
-Keep out of reach of children and pets.
-
-Avoid creating dust clouds when handling large amounts.
+If bleach has recently been used, thoroughly rinse the area before applying vinegar.
 
 ---
 
@@ -136,38 +150,45 @@ Avoid creating dust clouds when handling large amounts.
 
 Generally safe on:
 
+- Glass
+- Ceramic tile
 - Porcelain
-- Stainless steel
-- Ceramic surfaces
 - Most plastics
 
-Test first on:
+Use caution on:
 
+- Aluminum
 - Painted surfaces
-- Finished wood
-- Decorative finishes
+- Rubber components subjected to prolonged exposure
+
+Avoid use on:
+
+- Marble
+- Limestone
+- Travertine
+- Natural stone
+- Terrazzo
 
 ---
 
-# Related Procedures
+# Related Supplies
 
-- Plumbing Trap Maintenance
-- Laundry Maintenance
-- General Cleaning Procedures
+- Citric Acid
+- Washing Soda
+- Baking Soda
+- Borax
 
 ---
 
 # Philosophy
 
-Think of borax as a household support material.
+Think of vinegar as a general-purpose utility acid.
 
-Citric acid specializes in attacking mineral deposits.
+Citric acid is usually the better choice when the specific goal is removing scale, hard-water deposits, or appliance mineral buildup.
 
-Washing soda specializes in attacking grease and soap buildup.
+The strength of vinegar is not that it is the best cleaner for every job.
 
-Borax helps support cleaning, deodorizing, and maintenance programs where organic residues and biological growth are part of the problem.
-
-Used appropriately, borax can be a useful component in a well-rounded household maintenance toolkit.
+Its strength is that it is inexpensive, widely available, relatively safe, and useful across many everyday household tasks.
 
 ---
 
