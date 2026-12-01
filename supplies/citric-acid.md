@@ -176,7 +176,7 @@ Small, regular treatments are generally easier and more effective than waiting f
 
 # Authorship
 
-This guide originated from practical procedures developed and documented by Chris Uhler.
+This guide originated from practical procedures developed and documented by Chris Uhl.
 
 Research assistance, refinement, editing, organization, and technical review were provided with the assistance of Microsoft Copilot.
 
