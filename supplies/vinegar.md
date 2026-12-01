@@ -88,16 +88,28 @@ Avoid use on:
 
 ---
 
-# Laundry Applications
+## Laundry Applications
 
-Vinegar is sometimes used in the rinse cycle to:
+Vinegar can be useful in laundry maintenance where detergent residue, hard water, and accumulated deposits contribute to staining and fabric dulling.
 
-- Reduce odours
-- Assist in removing detergent residue
-- Act as a fabric-softener substitute
+One practical use is as part of a multi-cycle cleaning process for heavily stained or darkened fabrics.
 
-Because vinegar is relatively inexpensive, it remains a practical option when treating large volumes of water.
+In this role:
 
+- The wash cycle performs the primary cleaning.
+- Vinegar is used as a follow-up rinse treatment.
+- The acidic rinse helps remove residual alkaline deposits and detergent residues that may remain in the fabric.
+
+This approach can sometimes improve the appearance of fabrics that have gradually become grey, dingy, or stiff due to accumulated washing residues.
+
+Vinegar is not a substitute for detergent. Instead, it serves as a follow-up treatment that helps remove materials left behind after normal washing.
+
+For routine laundry use, vinegar may also be used:
+
+- As a fabric-softener substitute
+- To reduce detergent residue
+- To reduce odours
+- As an acidic rinse after alkaline cleaning treatments
 ---
 
 # Plumbing Trap Maintenance
