@@ -172,4 +172,17 @@ Citric acid works best as a maintenance tool rather than a rescue tool.
 
 Small, regular treatments are generally easier and more effective than waiting for years of mineral accumulation and attempting a single aggressive cleaning.
 
+---
+
+# Authorship
+
+This guide originated from practical procedures developed and documented by Chris Uhler.
+
+Research assistance, refinement, editing, organization, and technical review were provided with the assistance of Microsoft Copilot.
+
+The goal of guides.uhler.ca is to document practical household knowledge, maintenance procedures, and lessons learned in a form that can be shared, maintained, and improved over time.
+
+Suggestions, corrections, and additional experience are welcome.
+
+
 For homes supplied by hard water, keeping citric acid on hand is often less like owning a cleaner and more like owning a maintenance supply.
