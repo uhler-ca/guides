@@ -66,8 +66,7 @@ Regular use often reduces the need for more aggressive cleaning later.
 
 ---
 
-# Deep Drain Powder
-# or Laundry Booster
+# Deep Drain Powder (or Laundry Booster)
 
 ## Purpose
 
@@ -112,6 +111,8 @@ Provides mild cleaning and buffering action.
 Adds cleaning support while helping suppress biological growth and odours.
 
 Working together, these ingredients attack the buildup commonly found in plumbing traps without relying on harsh commercial drain cleaners.
+
+Add a half a cup to your laundry wash cycle as a boost to your normal detergent.
 
 ---
 
