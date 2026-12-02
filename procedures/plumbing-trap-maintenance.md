@@ -55,11 +55,11 @@ Targets:
 
 Use:
 
-- [Mid-Cycle Drain Powder](../formulations/drain-powders.md#mid-cycle-drain-powder)
+- [Mid-Cycle Drain Powder](../formulations/drain-powder.md#mid-cycle-drain-powder)
 
 See:
 
-- [Drain Maintenance Powders](../formulations/drain-maintenance-powders.md)
+- [Drain Maintenance Powders](../formulations/drain-powder.md)
 
 ### Notes
 
@@ -94,11 +94,11 @@ Targets:
 
 Use:
 
-- [Deep Drain Powder](../formulations/drain-maintenance-powders.md#deep-drain-powder)
+- [Deep Drain Powder](../formulations/drain-powder.md#deep-drain-powder)
 
 See:
 
-- [Drain Maintenance Powders](../formulations/drain-maintenance-powders.md)
+- [Drain Maintenance Powders](../formulations/drain-powder.md)
 
 ### Notes
 
@@ -135,10 +135,6 @@ Use:
 
 - [Citric Acid](../supplies/citric-acid.md)
 
-See:
-
-- [Citric Acid](../supplies/citric-acid.md)
-
 ### Notes
 
 Wait approximately one day after Step 2 before performing this treatment.
@@ -154,3 +150,79 @@ The alkaline cleaning stages and the citric acid stage are intended to perform d
 Contact time is generally more important than concentration.
 
 ---
+
+## Step 4: Biological Maintenance
+
+### Purpose
+
+Provides ongoing maintenance between cleaning cycles.
+
+Targets:
+
+- Organic films
+- Hair residue
+- Soap residue
+- Food particles
+
+### Treatment
+
+Install:
+
+- [Enzyme Drain Sticks](../supplies/enzyme-drain-sticks.md)
+
+See:
+
+- [Enzyme Drain Sticks](../supplies/enzyme-drain-sticks.md)
+
+### Notes
+
+Wait approximately one day after the citric acid treatment before installing a new enzyme stick.
+
+Citric acid is mildly antimicrobial and may reduce enzyme activity if both are introduced at the same time.
+
+---
+
+# Maintenance Schedule
+
+| Timing | Treatment |
+|----------|----------|
+| Mid-Month | Mid-Cycle Drain Powder |
+| End of Month | Deep Drain Powder |
+| Following Day | Citric Acid Treatment |
+| Following Day | Install Fresh Enzyme Stick |
+
+---
+
+continuously exposed to the same hard water while also collecting grease, soap residue, hair, and organic matter.
+
+For homes with hard water, regular maintenance of the trap is no different than regular maintenance of a dishwasher, washing machine, or coffee maker.
+
+Small, predictable maintenance actions are usually easier than recovering from years of accumulated buildup.
+
+---
+
+# Related Supplies
+
+- ../supplies/citric-acid.md
+- ../supplies/washing-soda.md
+- ../supplies/baking-soda.md
+- ../supplies/borax.md
+- ../supplies/enzyme-drain-sticks.md
+
+---
+
+# Related Formulations
+
+- ../formulations/drain-maintenance-powders.md
+
+---
+
+# Authorship
+
+This guide originated from practical procedures developed and documented by Chris Uhl.
+
+Research assistance, editing, organization, formatting, and technical review were provided with the assistance of Microsoft Copilot.
+
+The objective of guides.uhler.ca is to preserve practical household knowledge, maintenance procedures, and lessons learned in a form that can be shared, maintained, and improved over time.
+
+Suggestions, corrections, and additional experience are welcome.
