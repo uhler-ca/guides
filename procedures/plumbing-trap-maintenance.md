@@ -94,11 +94,11 @@ Targets:
 
 Use:
 
-- [Deep Drain Powder](../formulations/drain-powder.md#deep-drain-powder)
+- ../formulations/drain-maintenance-powders.md#deep-drain-powder
 
 See:
 
-- [Drain Maintenance Powders](../formulations/drain-powder.md)
+- ../formulations/drain-maintenance-powders.md
 
 ### Notes
 
@@ -113,6 +113,24 @@ Cover the drain to avoid accidental use and let sit overnight.
 Allow the treatment to remain in the plumbing trap overnight whenever practical.
 
 Longer contact times are generally more important than stronger concentrations.
+
+### Vinegar Follow-Up
+
+The following day, pour approximately one cup of household vinegar into the drain.
+
+The acidic vinegar reacts with the remaining alkaline material left behind by the Deep Drain Powder.
+
+This reaction produces bubbling and agitation within the trap and helps physically loosen softened deposits that may remain attached to trap surfaces.
+
+After adding the vinegar, use the sink normally.
+
+No special rinsing is required.
+
+### Why This Works
+
+The Deep Drain Powder is intended to soften and weaken accumulated deposits.
+
+The vinegar follow-up provides a physical disruption stage that helps detach loosened material before the mineral-removal stage begins.
 
 ---
 
@@ -192,8 +210,6 @@ Citric acid is mildly antimicrobial and may reduce enzyme activity if both are i
 | Following Day | Install Fresh Enzyme Stick |
 
 ---
-
-continuously exposed to the same hard water while also collecting grease, soap residue, hair, and organic matter.
 
 For homes with hard water, regular maintenance of the trap is no different than regular maintenance of a dishwasher, washing machine, or coffee maker.
 
