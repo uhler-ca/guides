@@ -55,7 +55,7 @@ Targets:
 
 Use:
 
-- [Mid-Cycle Drain Powder](../formulations/drain-maintenance-powders.md#mid-cycle-drain-powder)
+- [Mid-Cycle Drain Powder](../formulations/drain-powders.md#mid-cycle-drain-powder)
 
 See:
 
