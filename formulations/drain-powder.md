@@ -67,6 +67,7 @@ Regular use often reduces the need for more aggressive cleaning later.
 ---
 
 # Deep Drain Powder
+# or Laundry Booster
 
 ## Purpose
 
@@ -90,8 +91,7 @@ Targets:
 
 Combine thoroughly and store in a sealed, labelled container.
 
-Recommended label: "Deep Drain Powder"
-Recommended label: "Laundry Booster"
+Recommended label: "Deep Drain Powder" and "Laundry Booster"
 
 ---
 
