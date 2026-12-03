@@ -94,11 +94,11 @@ Targets:
 
 Use:
 
-[Deep Drain Powder](../formulations/drain-maintenance-powders.md#deep-drain-powder)
+[Deep Drain Powder](../formulations/drain-powder.md#deep-drain-powder-or-laundry-booster)
 
 See:
 
-[Drain Powder Formulations](../formulations/drain-maintenance-powders.md)
+[Drain Powder Formulations](../formulations/drain-powder.md#deep-drain-powder-or-laundry-booster)
 
 ### Notes
 
