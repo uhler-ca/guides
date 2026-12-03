@@ -8,7 +8,9 @@ Various guides on the things I've discovered
 - [Borax](../supplies/borax.md)
 - [Enzyme Drain Sticks](../supplies/enzyme-drain-sticks.md)
 
-## How to Mix it
+## Mix it to Make
+- [Citric Acid Spray](/formulations/citric-acid-spray.md)
+- [Drain Powder](/formulations/drain-powder.md)
 
 ## How to Use it
-
+- [Plumbing Trap Maintenance](/procedures/plumbing-trap-maintenance.md)
