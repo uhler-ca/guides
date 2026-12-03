@@ -59,7 +59,7 @@ Use:
 
 See:
 
-- [Drain Maintenance Powders](../formulations/drain-powder.md)
+- [Drain Powder Formulations](../formulations/drain-powder.md)
 
 ### Notes
 
@@ -94,11 +94,11 @@ Targets:
 
 Use:
 
-- ../formulations/drain-maintenance-powders.md#deep-drain-powder
+[Deep Drain Powder](../formulations/drain-maintenance-powders.md#deep-drain-powder)
 
 See:
 
-- ../formulations/drain-maintenance-powders.md
+[Drain Powder Formulations](../formulations/drain-maintenance-powders.md)
 
 ### Notes
 
@@ -219,17 +219,17 @@ Small, predictable maintenance actions are usually easier than recovering from y
 
 # Related Supplies
 
-- ../supplies/citric-acid.md
-- ../supplies/washing-soda.md
-- ../supplies/baking-soda.md
-- ../supplies/borax.md
-- ../supplies/enzyme-drain-sticks.md
+- [Citric Acid](../supplies/citric-acid.md)
+- [Washing Soda](../supplies/washing-soda.md)
+- [Baking Soda](../supplies/baking-soda.md)
+- [Borax](../supplies/borax.md)
+- [Enzyme Drain Sticks](../supplies/enzyme-drain-sticks.md)
 
 ---
 
 # Related Formulations
 
-- ../formulations/drain-maintenance-powders.md
+- [Drain Powders](../formulations/drain-powders.md)
 
 ---
 
